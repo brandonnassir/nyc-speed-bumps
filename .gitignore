@@ -1,0 +1,5 @@
+# Downloaded and original data stay on the computer. The notebook downloads what it needs.
+data/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/

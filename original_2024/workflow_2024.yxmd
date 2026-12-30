@@ -1,0 +1,638 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="12">data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp</File>
+          <FormatSpecificOptions>
+            <Projection />
+            <AllStrings>False</AllStrings>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="date_date_" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="Date" />
+            <Field name="time_date_" size="254" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="V_WString" />
+            <Field name="from_stree" size="254" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="V_WString" />
+            <Field name="humps" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="Double" />
+            <Field name="on_street" size="254" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="V_WString" />
+            <Field name="shape_leng" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="Double" />
+            <Field name="to_street" size="254" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="V_WString" />
+            <Field name="SpatialObj" size="2147483647" source="File: data\VZV_Speed Humps\geo_export_de4643e6-4e97-48d6-a482-9ef74d9eb6a8.shp" type="SpatialObj" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>True</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Motor_Vehicle_Collisions_-_Crashes_20240305.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CRASH DATE" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CRASH TIME" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="BOROUGH" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="ZIP CODE" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="LATITUDE" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="LONGITUDE" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="LOCATION" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="ON STREET NAME" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CROSS STREET NAME" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="OFF STREET NAME" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF PERSONS INJURED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF PERSONS KILLED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF PEDESTRIANS INJURED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF PEDESTRIANS KILLED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF CYCLIST INJURED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF CYCLIST KILLED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF MOTORIST INJURED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="NUMBER OF MOTORIST KILLED" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CONTRIBUTING FACTOR VEHICLE 1" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CONTRIBUTING FACTOR VEHICLE 2" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CONTRIBUTING FACTOR VEHICLE 3" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CONTRIBUTING FACTOR VEHICLE 4" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="CONTRIBUTING FACTOR VEHICLE 5" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="COLLISION_ID" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="VEHICLE TYPE CODE 1" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="VEHICLE TYPE CODE 2" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="VEHICLE TYPE CODE 3" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="VEHICLE TYPE CODE 4" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+            <Field name="VEHICLE TYPE CODE 5" size="254" source="File: data\Motor_Vehicle_Collisions_-_Crashes_20240305.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Buffer.Buffer">
+        <Position x="342" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SpatialObjectField>SpatialObj</SpatialObjectField>
+          <IncludeSourceInOutput value="False" />
+          <GeneralizeToOnePercent value="True" />
+          <BufferSizeSource>SpecificValue</BufferSizeSource>
+          <BufferSizeSpecificValue>0.06</BufferSizeSpecificValue>
+          <Units>Kilometers</Units>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxBuffer" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="330" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>IsNotNull</Operator>
+            <Field>LATITUDE</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2024-03-13 09:09:03</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>
+              </Operand>
+              <StartDate>2024-03-13 09:09:03</StartDate>
+              <EndDate>2024-03-13 09:09:03</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>!IsNull([LATITUDE])</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.SpatialMatch.SpatialMatch">
+        <Position x="678" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Target SpatialObj="SpatialObj_Buffer" />
+          <Universe SpatialObj="Centroid" />
+          <Method method="T********|****T****|***T*****|*T*******" />
+          <SelectConfiguration>
+            <Configuration outputConnection="Matched">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>SpatialObj_Buffer Where Target Touches or Intersects Universe Centroid</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSpatialMatch" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1146" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="shape_leng" action="GroupBy" rename="shape_leng" />
+            <SummarizeField field="binary" action="GroupBy" rename="binary" />
+            <SummarizeField field="NUMBER OF PERSONS KILLED" action="Sum" rename="Sum_NUMBER OF PERSONS KILLED" />
+            <SummarizeField field="NUMBER OF PERSONS INJURED" action="Sum" rename="Sum_NUMBER OF PERSONS INJURED" />
+            <SummarizeField field="NUMBER OF PEDESTRIANS INJURED" action="Sum" rename="Sum_NUMBER OF PEDESTRIANS INJURED" />
+            <SummarizeField field="NUMBER OF PEDESTRIANS KILLED" action="Sum" rename="Sum_NUMBER OF PEDESTRIANS KILLED" />
+            <SummarizeField field="NUMBER OF CYCLIST INJURED" action="Sum" rename="Sum_NUMBER OF CYCLIST INJURED" />
+            <SummarizeField field="NUMBER OF CYCLIST KILLED" action="Sum" rename="Sum_NUMBER OF CYCLIST KILLED" />
+            <SummarizeField field="NUMBER OF MOTORIST INJURED" action="Sum" rename="Sum_NUMBER OF MOTORIST INJURED" />
+            <SummarizeField field="NUMBER OF MOTORIST KILLED" action="Sum" rename="Sum_NUMBER OF MOTORIST KILLED" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="966" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="DateTimeDiff([date_date_],DateTimeNow(),&quot;days&quot;)" field="days_since_installation" size="2" type="Int16" />
+            <FormulaField expression="DateTimeAdd([date_date_],[days_since_installation],&quot;days&quot;)" field="past_reference" size="10" type="Date" />
+            <FormulaField expression="IF ([date_date_] &lt; [CRASH DATE]) and ([CRASH DATE] &lt; DateTimeNow()) THEN 1 ELSEIF [past_reference] &lt; [CRASH DATE] and ([CRASH DATE] &lt; [date_date_]) THEN 2 ELSE 0 ENDIF" field="binary" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>days_since_installation = DateTimeDiff([date_date_],DateTimeNow(),"days")
+past_r...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="138" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="CRASH DATE" selected="True" />
+            <SelectField field="LATITUDE" selected="True" />
+            <SelectField field="LONGITUDE" selected="True" />
+            <SelectField field="NUMBER OF PERSONS INJURED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF PERSONS KILLED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF PEDESTRIANS INJURED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF PEDESTRIANS KILLED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF CYCLIST INJURED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF CYCLIST KILLED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF MOTORIST INJURED" selected="True" type="Int16" size="2" />
+            <SelectField field="NUMBER OF MOTORIST KILLED" selected="True" type="Int16" size="2" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.CreatePoints.CreatePoints">
+        <Position x="522" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields fieldX="LONGITUDE" fieldY="LATITUDE" />
+          <Mode>Double</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxCreatePoints" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="474" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile />
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Map</DefaultTab>
+              <Hints>
+                <Map>
+                  <BaseMap>Latest:CloudMade</BaseMap>
+                </Map>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.TradeArea.TradeArea">
+        <Position x="618" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SpatialObj field="Centroid" includeOut="True" />
+          <Units units="Kilometers" noOverlap="False" />
+          <Radius_FromField value="False" />
+          <Radii>0.01</Radii>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>0.01 Kilometers</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxTradeArea" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="426" y="258" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="DateTimeParse([CRASH DATE],&quot;%m/%d/%y&quot;)" field="CRASH DATE" size="254" type="V_String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[CRASH DATE = DateTimeParse([CRASH DATE],"%m/%d/%y")
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1146" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="binary" action="GroupBy" rename="binary" />
+            <SummarizeField field="binary" action="Count" rename="Count" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="774" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>&gt;</Operator>
+            <Field>date_date_</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2024-03-13 08:53:32</PeriodDate>
+              <PeriodType>days</PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>2019-01-01</Operand>
+              <StartDate>2024-03-13 08:53:32</StartDate>
+              <EndDate>2024-03-13 08:53:32</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[date_date_] &gt; "2019-01-01"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="858" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1062" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>binary</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2024-03-13 11:57:42</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>0</Operand>
+              <StartDate>2024-03-13 11:57:42</StartDate>
+              <EndDate>2024-03-13 11:57:42</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[binary] = "0"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1362" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="binary" action="GroupBy" rename="binary" />
+            <SummarizeField field="Sum_NUMBER OF PERSONS KILLED" action="Sum" rename="Sum_Sum_NUMBER OF PERSONS KILLED" />
+            <SummarizeField field="Sum_NUMBER OF PERSONS INJURED" action="Sum" rename="Sum_Sum_NUMBER OF PERSONS INJURED" />
+            <SummarizeField field="Sum_NUMBER OF PEDESTRIANS INJURED" action="Sum" rename="Sum_Sum_NUMBER OF PEDESTRIANS INJURED" />
+            <SummarizeField field="Sum_NUMBER OF PEDESTRIANS KILLED" action="Sum" rename="Sum_Sum_NUMBER OF PEDESTRIANS KILLED" />
+            <SummarizeField field="Sum_NUMBER OF CYCLIST INJURED" action="Sum" rename="Sum_Sum_NUMBER OF CYCLIST INJURED" />
+            <SummarizeField field="Sum_NUMBER OF CYCLIST KILLED" action="Sum" rename="Sum_Sum_NUMBER OF CYCLIST KILLED" />
+            <SummarizeField field="Sum_NUMBER OF MOTORIST INJURED" action="Sum" rename="Sum_Sum_NUMBER OF MOTORIST INJURED" />
+            <SummarizeField field="Sum_NUMBER OF MOTORIST KILLED" action="Sum" rename="Sum_Sum_NUMBER OF MOTORIST KILLED" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1254" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="858" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile />
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Map</DefaultTab>
+              <Hints>
+                <Map>
+                  <BaseMap>Latest:Streets</BaseMap>
+                </Map>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="6" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="6" Connection="Universe" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="True" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Matched" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="True" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="True" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="False" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="False" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>speedbumbs_workflow</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="5ffae065-1e90-4a07-89c8-84cc37437cd6" />
+      <Telemetry>
+        <PreviousWorkflowId value="93d31d22-fded-4d68-980f-9fc7b4f84aad" />
+        <OriginWorkflowId value="46255237-c20b-40b3-9855-81d3ba6fe4ea" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
