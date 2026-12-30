@@ -4,6 +4,8 @@
 
 In 2024 I reported that crashes fell 37% near New York's new speed bumps. This project checks that claim in Python, with current city data. The speed bumps weren't the reason for that drop. They do seem to protect people on foot.
 
+**[See the map and charts](https://brandonnassir.github.io/projects/nyc-speed-bumps.html)** on my portfolio, or read the [one-page summary](speed-bumps-summary.pdf).
+
 ![Pedestrians hurt or killed on blocks that got speed bumps, compared with blocks still waiting. The two match for three years before. After, fewer are hurt on the blocks that got them.](results/pedestrians.png)
 
 ## What I found
@@ -42,6 +44,7 @@ The notebook repeats the test ten other ways, runs two checks that should find n
 | | |
 |---|---|
 | [`speed_bumps.ipynb`](speed_bumps.ipynb) | The full analysis, with results already in it |
+| [`speed-bumps-summary.pdf`](speed-bumps-summary.pdf) | The findings on one page |
 | [`results/`](results) | What the notebook saves: charts, numbers, map data and the list of approved blocks still waiting |
 | [`original_2024/`](original_2024) | My 2024 datathon entry, and what it got wrong |
 
